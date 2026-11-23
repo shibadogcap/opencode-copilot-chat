@@ -709,6 +709,18 @@
       "tooltip": "Price Per 1M token -- Input 1.36$, Output 4.18$, Cache 0.14$"
     },
     {
+      "id": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.075$, Output 0.3$, Cache 0.015$"
+    },
+    {
       "id": "thinkingmachines/inkling",
       "name": "Inkling",
       "url": "https://api.commandcode.ai/provider/v1",
