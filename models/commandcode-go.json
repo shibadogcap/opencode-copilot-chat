@@ -529,18 +529,6 @@
       "tooltip": "Price Per 1M token -- Input 0.3$, Output 0.9$, Cache 0.06$"
     },
     {
-      "id": "stepfun/Step-5-Preview",
-      "name": "Step 5 Preview",
-      "url": "https://api.commandcode.ai/provider/v1",
-      "apiType": "chat-completions",
-      "toolCalling": true,
-      "vision": true,
-      "thinking": true,
-      "maxInputTokens": 1000000,
-      "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 1$, Output 2.7$, Cache 0.05$"
-    },
-    {
       "id": "stepfun/Step-3.7-Flash",
       "name": "Step 3.7 Flash",
       "url": "https://api.commandcode.ai/provider/v1",
