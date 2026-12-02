@@ -145,6 +145,18 @@
       "tooltip": "Price Per 1M token -- Input 0.6$, Output 3$, Cache 0.1$"
     },
     {
+      "id": "zai-org/GLM-5.4",
+      "name": "GLM-5.4",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 1.4$, Output 4.4$, Cache 0.26$"
+    },
+    {
       "id": "z-ai/glm-5.3-flash",
       "name": "GLM-5.3 Flash",
       "url": "https://api.commandcode.ai/provider/v1",
@@ -1223,6 +1235,18 @@
       "maxInputTokens": 524288,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 1.36$, Output 4.18$, Cache 0.14$"
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": false,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",

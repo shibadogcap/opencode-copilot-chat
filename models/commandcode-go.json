@@ -697,6 +697,18 @@
       "tooltip": "Price Per 1M token -- Input 1.36$, Output 4.18$, Cache 0.14$"
     },
     {
+      "id": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": false,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+    },
+    {
       "id": "thinkingmachines/inkling-2-mini",
       "name": "Inkling 2 Mini",
       "url": "https://api.commandcode.ai/provider/v1",
