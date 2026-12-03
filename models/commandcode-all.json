@@ -13,14 +13,26 @@
       "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Flint",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Flint 1.1",
       "url": "https://api.commandcode.ai/provider/v1",
       "apiType": "chat-completions",
       "toolCalling": true,
       "vision": false,
       "thinking": true,
       "maxInputTokens": 262144,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+    },
+    {
+      "id": "reflection/beam-contributor:free",
+      "name": "Beam 1.0 Contributor",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": false,
+      "thinking": true,
+      "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
     },
@@ -239,6 +251,18 @@
       "maxInputTokens": 200000,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 1$, Output 3.2$, Cache 0.2$"
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax M4",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.8$, Output 3.1$, Cache 0.05$"
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -1247,6 +1271,30 @@
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 4194304,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.3$, Output 1$, Cache 0.03$"
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
