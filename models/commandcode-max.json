@@ -1270,7 +1270,7 @@
       "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
     },
     {
       "id": "subquadratic/subq-savant-1.4",
