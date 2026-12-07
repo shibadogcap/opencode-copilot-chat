@@ -758,7 +758,7 @@
         "thinking": true,
         "maxInputTokens": 4194304,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
         "id": "thinkingmachines/inkling-2-small",
@@ -1737,7 +1737,7 @@
         "thinking": true,
         "maxInputTokens": 4194304,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
         "id": "thinkingmachines/inkling-2-small",
@@ -2968,7 +2968,7 @@
         "thinking": true,
         "maxInputTokens": 4194304,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
         "id": "thinkingmachines/inkling-2-small",
@@ -4343,7 +4343,7 @@
         "thinking": true,
         "maxInputTokens": 4194304,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
         "id": "thinkingmachines/inkling-2-small",
@@ -5730,7 +5730,7 @@
         "thinking": true,
         "maxInputTokens": 4194304,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
         "id": "thinkingmachines/inkling-2-small",
