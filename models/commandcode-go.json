@@ -25,6 +25,18 @@
       "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
     },
     {
+      "id": "stealth/crux-alpha:free",
+      "name": "Crux Alpha",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+    },
+    {
       "id": "recursive/flint-v1.1:free",
       "name": "Flint 1.1",
       "url": "https://api.commandcode.ai/provider/v1",
@@ -43,6 +55,18 @@
       "apiType": "chat-completions",
       "toolCalling": true,
       "vision": false,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Muse Ember 1.1",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
       "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
@@ -595,7 +619,7 @@
       "apiType": "chat-completions",
       "toolCalling": true,
       "vision": true,
-      "thinking": false,
+      "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 0.435$, Output 0.87$, Cache 0.0036$"
@@ -607,7 +631,7 @@
       "apiType": "chat-completions",
       "toolCalling": true,
       "vision": true,
-      "thinking": false,
+      "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 0.14$, Output 0.28$, Cache 0.0028$"
@@ -659,6 +683,18 @@
       "maxInputTokens": 1050000,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 0.2$, Output 1.2$, Cache 0.02$, Cache 0.25$"
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.07$, Output 0.35$, Cache 0.002$"
     },
     {
       "id": "meta/muse-ember",
@@ -745,7 +781,7 @@
       "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
     },
     {
-      "id": "subquadratic/subq-savant-1.4",
+      "id": "subquadratic/subq-savant-1.4:free",
       "name": "SubQ Savant 1.4",
       "url": "https://api.commandcode.ai/provider/v1",
       "apiType": "chat-completions",
@@ -755,6 +791,18 @@
       "maxInputTokens": 4194304,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 4194304,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
