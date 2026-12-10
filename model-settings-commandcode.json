@@ -17,18 +17,6 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
-        "id": "stealth/tinsel-alpha:free",
-        "name": "Tinsel Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
         "id": "stealth/crux-alpha:free",
         "name": "Crux Alpha",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -876,18 +864,6 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
-        "id": "stealth/tinsel-alpha:free",
-        "name": "Tinsel Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
         "id": "stealth/crux-alpha:free",
         "name": "Crux Alpha",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -1305,7 +1281,7 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2.4$, Output 9.6$, Cache 0.048$"
+        "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
       },
       {
         "id": "Qwen/Qwen4-Max",
@@ -1927,18 +1903,6 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
-        "id": "stealth/tinsel-alpha:free",
-        "name": "Tinsel Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
         "id": "stealth/crux-alpha:free",
         "name": "Crux Alpha",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -2356,7 +2320,7 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2.4$, Output 9.6$, Cache 0.048$"
+        "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
       },
       {
         "id": "Qwen/Qwen4-Max",
@@ -3206,18 +3170,6 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
-        "id": "stealth/tinsel-alpha:free",
-        "name": "Tinsel Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
         "id": "stealth/crux-alpha:free",
         "name": "Crux Alpha",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -3635,7 +3587,7 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2.4$, Output 9.6$, Cache 0.048$"
+        "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
       },
       {
         "id": "Qwen/Qwen4-Max",
@@ -4641,18 +4593,6 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
-        "id": "stealth/tinsel-alpha:free",
-        "name": "Tinsel Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
         "id": "stealth/crux-alpha:free",
         "name": "Crux Alpha",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -5070,7 +5010,7 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2.4$, Output 9.6$, Cache 0.048$"
+        "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
       },
       {
         "id": "Qwen/Qwen4-Max",
