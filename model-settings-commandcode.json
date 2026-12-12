@@ -4022,6 +4022,18 @@
         "tooltip": "Price Per 1M token -- Input 10$, Output 50$, Cache 1$, Cache 12.5$"
       },
       {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 8$, Output 40$, Cache 0.4$, Cache 10$"
+      },
+      {
         "id": "gpt-6.2-astra",
         "name": "GPT-6.2 Astra",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -5443,6 +5455,18 @@
         "maxInputTokens": 1050000,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 10$, Output 50$, Cache 1$, Cache 12.5$"
+      },
+      {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 8$, Output 40$, Cache 0.4$, Cache 10$"
       },
       {
         "id": "gpt-6.2-astra",
