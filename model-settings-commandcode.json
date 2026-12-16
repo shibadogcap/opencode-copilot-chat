@@ -5,6 +5,18 @@
     "apiKey": "replace_with_your_api_key",
     "models": [
       {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
+      },
+      {
         "id": "stealth/glyph-cluster:free",
         "name": "Glyph Cluster",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -382,7 +394,7 @@
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
-        "vision": true,
+        "vision": false,
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
@@ -840,6 +852,18 @@
     "apiKey": "replace_with_your_api_key",
     "models": [
       {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
+      },
+      {
         "id": "stealth/glyph-cluster:free",
         "name": "Glyph Cluster",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -1229,7 +1253,7 @@
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
-        "vision": true,
+        "vision": false,
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
@@ -1867,6 +1891,18 @@
     "apiKey": "replace_with_your_api_key",
     "models": [
       {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
+      },
+      {
         "id": "stealth/glyph-cluster:free",
         "name": "Glyph Cluster",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -2256,7 +2292,7 @@
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
-        "vision": true,
+        "vision": false,
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
@@ -3122,6 +3158,18 @@
     "apiKey": "replace_with_your_api_key",
     "models": [
       {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
+      },
+      {
         "id": "stealth/glyph-cluster:free",
         "name": "Glyph Cluster",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -3511,7 +3559,7 @@
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
-        "vision": true,
+        "vision": false,
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
@@ -4545,6 +4593,18 @@
     "apiKey": "replace_with_your_api_key",
     "models": [
       {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
+      },
+      {
         "id": "stealth/glyph-cluster:free",
         "name": "Glyph Cluster",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -4934,7 +4994,7 @@
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
-        "vision": true,
+        "vision": false,
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
