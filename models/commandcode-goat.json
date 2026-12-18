@@ -901,6 +901,30 @@
       "tooltip": "Price Per 1M token -- Input 1.36$, Output 4.18$, Cache 0.14$"
     },
     {
+      "id": "mistral/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.21$, Output 0.6$, Cache 0.025$"
+    },
+    {
+      "id": "mistral/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.105$, Output 0.3$, Cache 0.0125$"
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Ergo 1.0",
       "url": "https://api.commandcode.ai/provider/v1",
@@ -911,18 +935,6 @@
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
-    },
-    {
-      "id": "subquadratic/subq-savant-1.4:free",
-      "name": "SubQ Savant 1.4",
-      "url": "https://api.commandcode.ai/provider/v1",
-      "apiType": "chat-completions",
-      "toolCalling": true,
-      "vision": true,
-      "thinking": true,
-      "maxInputTokens": 4194304,
-      "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
     },
     {
       "id": "subquadratic/subq-savant-1.4",
