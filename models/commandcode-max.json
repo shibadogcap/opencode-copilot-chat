@@ -1033,6 +1033,18 @@
       "tooltip": "Price Per 1M token -- Input 2$, Output 8$, Cache 0.5$, Cache 0$"
     },
     {
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1000000,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 1.5$, Output 7.5$, Cache 0.075$"
+    },
+    {
       "id": "google/gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "url": "https://api.commandcode.ai/provider/v1",
