@@ -6,7 +6,7 @@
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -25,18 +25,6 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
-        "id": "stealth/crux-alpha:free",
-        "name": "Crux Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -387,18 +375,6 @@
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0.28$, Output 0.56$, Cache 0.07$"
-      },
-      {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (latest)",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "maxInputTokens": 1000000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
@@ -770,7 +746,19 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
+        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 4194304,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
       },
       {
         "id": "subquadratic/subq-savant-1.4",
@@ -841,7 +829,7 @@
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -860,18 +848,6 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
-        "id": "stealth/crux-alpha:free",
-        "name": "Crux Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -1236,18 +1212,6 @@
         "tooltip": "Price Per 1M token -- Input 0.28$, Output 0.56$, Cache 0.07$"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (latest)",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "maxInputTokens": 1000000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
-      },
-      {
         "id": "deepseek/deepseek-v4.1-flash-fast",
         "name": "DeepSeek V4.1 Flash Fast (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -1546,6 +1510,18 @@
         "maxInputTokens": 262144,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0.2$, Output 0.5$, Cache 0.04$"
+      },
+      {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$, Cache 2.5$"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -1785,7 +1761,19 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
+        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 4194304,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
       },
       {
         "id": "subquadratic/subq-savant-1.4",
@@ -1880,7 +1868,7 @@
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -1899,18 +1887,6 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
-        "id": "stealth/crux-alpha:free",
-        "name": "Crux Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -2275,18 +2251,6 @@
         "tooltip": "Price Per 1M token -- Input 0.28$, Output 0.56$, Cache 0.07$"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (latest)",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "maxInputTokens": 1000000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
-      },
-      {
         "id": "deepseek/deepseek-v4.1-flash-fast",
         "name": "DeepSeek V4.1 Flash Fast (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -2585,6 +2549,18 @@
         "maxInputTokens": 262144,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0.2$, Output 0.5$, Cache 0.04$"
+      },
+      {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$, Cache 2.5$"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -3052,7 +3028,19 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
+        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 4194304,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
       },
       {
         "id": "subquadratic/subq-savant-1.4",
@@ -3147,7 +3135,7 @@
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -3166,18 +3154,6 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
-        "id": "stealth/crux-alpha:free",
-        "name": "Crux Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -3542,18 +3518,6 @@
         "tooltip": "Price Per 1M token -- Input 0.28$, Output 0.56$, Cache 0.07$"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (latest)",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "maxInputTokens": 1000000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
-      },
-      {
         "id": "deepseek/deepseek-v4.1-flash-fast",
         "name": "DeepSeek V4.1 Flash Fast (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -3890,6 +3854,18 @@
         "tooltip": "Price Per 1M token -- Input 10$, Output 50$, Cache 1$, Cache 12.5$"
       },
       {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$, Cache 5$"
+      },
+      {
         "id": "claude-opus-5-5",
         "name": "Claude Opus 5.5",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -3936,6 +3912,18 @@
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 5$, Output 25$, Cache 0.5$, Cache 6.25$"
+      },
+      {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$, Cache 2.5$"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -4475,7 +4463,19 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
+        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 4194304,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
       },
       {
         "id": "subquadratic/subq-savant-1.4",
@@ -4582,7 +4582,7 @@
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -4601,18 +4601,6 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
-      },
-      {
-        "id": "stealth/crux-alpha:free",
-        "name": "Crux Alpha",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": true,
-        "thinking": true,
-        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -4977,18 +4965,6 @@
         "tooltip": "Price Per 1M token -- Input 0.28$, Output 0.56$, Cache 0.07$"
       },
       {
-        "id": "deepseek/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (latest)",
-        "url": "https://api.commandcode.ai/provider/v1",
-        "apiType": "chat-completions",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "maxInputTokens": 1000000,
-        "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 0.15$, Output 0.6$, Cache 0.003$"
-      },
-      {
         "id": "deepseek/deepseek-v4.1-flash-fast",
         "name": "DeepSeek V4.1 Flash Fast (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -5325,6 +5301,18 @@
         "tooltip": "Price Per 1M token -- Input 10$, Output 50$, Cache 1$, Cache 12.5$"
       },
       {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$, Cache 5$"
+      },
+      {
         "id": "claude-opus-5-5",
         "name": "Claude Opus 5.5",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -5371,6 +5359,18 @@
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 5$, Output 25$, Cache 0.5$, Cache 6.25$"
+      },
+      {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "messages",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$, Cache 2.5$"
       },
       {
         "id": "claude-sonnet-5-5",
@@ -5910,7 +5910,19 @@
         "thinking": true,
         "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$"
+        "tooltip": "Price Per 1M token -- Input 1$, Output 3$, Cache 0.03$, Cache 1.25$"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 4194304,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.1$, Output 0.5$, Cache 0.01$"
       },
       {
         "id": "subquadratic/subq-savant-1.4",
