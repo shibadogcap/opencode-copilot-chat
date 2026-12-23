@@ -29,6 +29,18 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
+        "id": "stealth/crux-alpha:free",
+        "name": "Crux Alpha",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+      },
+      {
         "id": "recursive/flint-v1.1:free",
         "name": "Flint 1.1",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -852,6 +864,18 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
+        "id": "stealth/crux-alpha:free",
+        "name": "Crux Alpha",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+      },
+      {
         "id": "recursive/flint-v1.1:free",
         "name": "Flint 1.1",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -1858,6 +1882,18 @@
         "maxInputTokens": 32000,
         "maxOutputTokens": 32000,
         "tooltip": "Price Per 1M token -- Input 0.042$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "subquadratic/subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": false,
+        "thinking": false,
+        "maxInputTokens": 393216,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.02$, Output 0$, Cache 0.02$"
       }
     ]
   },
@@ -1887,6 +1923,18 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "stealth/crux-alpha:free",
+        "name": "Crux Alpha",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -3125,6 +3173,18 @@
         "maxInputTokens": 32000,
         "maxOutputTokens": 32000,
         "tooltip": "Price Per 1M token -- Input 0.042$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "subquadratic/subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": false,
+        "thinking": false,
+        "maxInputTokens": 393216,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.02$, Output 0$, Cache 0.02$"
       }
     ]
   },
@@ -3154,6 +3214,18 @@
         "vision": false,
         "thinking": true,
         "maxInputTokens": 256000,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "stealth/crux-alpha:free",
+        "name": "Crux Alpha",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1048576,
         "maxOutputTokens": 128000,
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
@@ -4560,6 +4632,18 @@
         "maxInputTokens": 32000,
         "maxOutputTokens": 32000,
         "tooltip": "Price Per 1M token -- Input 0.042$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "subquadratic/subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": false,
+        "thinking": false,
+        "maxInputTokens": 393216,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.02$, Output 0$, Cache 0.02$"
       },
       {
         "id": "claude-haiku-4-5-20251001",
@@ -4605,6 +4689,18 @@
         "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
       },
       {
+        "id": "stealth/crux-alpha:free",
+        "name": "Crux Alpha",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0$, Output 0$, Cache 0$"
+      },
+      {
         "id": "recursive/flint-v1.1:free",
         "name": "Flint 1.1",
         "url": "https://api.commandcode.ai/provider/v1",
@@ -6007,6 +6103,18 @@
         "maxInputTokens": 32000,
         "maxOutputTokens": 32000,
         "tooltip": "Price Per 1M token -- Input 0.042$, Output 0$, Cache 0$"
+      },
+      {
+        "id": "subquadratic/subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "url": "https://api.commandcode.ai/provider/v1",
+        "apiType": "chat-completions",
+        "toolCalling": true,
+        "vision": false,
+        "thinking": false,
+        "maxInputTokens": 393216,
+        "maxOutputTokens": 128000,
+        "tooltip": "Price Per 1M token -- Input 0.02$, Output 0$, Cache 0.02$"
       },
       {
         "id": "claude-haiku-4-5-20251001",
