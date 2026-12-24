@@ -390,7 +390,7 @@
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
-        "name": "DeepSeek V4.1 Flash Fast (latest)",
+        "name": "DeepSeek V4.1 Flash Fast 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -1237,7 +1237,7 @@
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
-        "name": "DeepSeek V4.1 Flash Fast (latest)",
+        "name": "DeepSeek V4.1 Flash Fast 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -2300,7 +2300,7 @@
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
-        "name": "DeepSeek V4.1 Flash Fast (latest)",
+        "name": "DeepSeek V4.1 Flash Fast 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -3591,7 +3591,7 @@
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
-        "name": "DeepSeek V4.1 Flash Fast (latest)",
+        "name": "DeepSeek V4.1 Flash Fast 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
@@ -5062,7 +5062,7 @@
       },
       {
         "id": "deepseek/deepseek-v4.1-flash-fast",
-        "name": "DeepSeek V4.1 Flash Fast (latest)",
+        "name": "DeepSeek V4.1 Flash Fast 1214 (latest)",
         "url": "https://api.commandcode.ai/provider/v1",
         "apiType": "chat-completions",
         "toolCalling": true,
