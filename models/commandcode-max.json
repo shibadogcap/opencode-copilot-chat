@@ -121,6 +121,18 @@
       "tooltip": "Price Per 1M token -- Input 0.14$, Output 0.58$, Cache 0.035$"
     },
     {
+      "id": "moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "url": "https://api.commandcode.ai/provider/v1",
+      "apiType": "chat-completions",
+      "toolCalling": true,
+      "vision": true,
+      "thinking": true,
+      "maxInputTokens": 1048576,
+      "maxOutputTokens": 128000,
+      "tooltip": "Price Per 1M token -- Input 0.3$, Output 1.2$, Cache 0.006$, Cache 0.3$"
+    },
+    {
       "id": "moonshotai/Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "url": "https://api.commandcode.ai/provider/v1",
@@ -167,18 +179,6 @@
       "maxInputTokens": 262000,
       "maxOutputTokens": 128000,
       "tooltip": "Price Per 1M token -- Input 1.9$, Output 8$, Cache 0.38$"
-    },
-    {
-      "id": "moonshotai/Kimi-K2.6",
-      "name": "Kimi K2.6",
-      "url": "https://api.commandcode.ai/provider/v1",
-      "apiType": "chat-completions",
-      "toolCalling": true,
-      "vision": true,
-      "thinking": false,
-      "maxInputTokens": 256000,
-      "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 0.95$, Output 4$, Cache 0.16$"
     },
     {
       "id": "moonshotai/Kimi-K2.5",
@@ -430,7 +430,7 @@
       "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
+      "tooltip": "Price Per 1M token -- Input 0.375$, Output 1.5$, Cache 0.0075$"
     },
     {
       "id": "Qwen/Qwen4-Max",
