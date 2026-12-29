@@ -430,7 +430,7 @@
       "thinking": true,
       "maxInputTokens": 1048576,
       "maxOutputTokens": 128000,
-      "tooltip": "Price Per 1M token -- Input 0.375$, Output 1.5$, Cache 0.0075$"
+      "tooltip": "Price Per 1M token -- Input 1.2$, Output 4.8$, Cache 0.024$"
     },
     {
       "id": "Qwen/Qwen4-Max",
