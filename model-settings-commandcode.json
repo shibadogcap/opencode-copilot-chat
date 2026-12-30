@@ -2860,7 +2860,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-4-neon",
@@ -2884,7 +2884,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-3.8-flash",
@@ -4307,7 +4307,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-4-neon",
@@ -4331,7 +4331,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-3.8-flash",
@@ -5790,7 +5790,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-4-neon",
@@ -5814,7 +5814,7 @@
         "thinking": true,
         "maxInputTokens": 1000000,
         "maxOutputTokens": 128000,
-        "tooltip": "Price Per 1M token -- Input 2$, Output 10$, Cache 0.1$"
+        "tooltip": "Price Per 1M token -- Input 4$, Output 20$, Cache 0.2$"
       },
       {
         "id": "google/gemini-3.8-flash",
